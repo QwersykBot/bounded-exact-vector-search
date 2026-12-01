@@ -1,0 +1,9 @@
+{
+  "focused_unittest_count": 9,
+  "unittest_exit_code": 0,
+  "example_exit_code": 0,
+  "native_failed_build_cases": "nonfinite row; norm violation; allocation failures before Index/codes/metadata completion",
+  "canonical_fixture": "31 database rows x17 dimensions,3 queries, duplicates/zero; native and Python scalar-float64 distances and IDs exactly agree",
+  "no_benchmark_run": true,
+  "source_after_tests_changed_only_in_documentation": true
+}

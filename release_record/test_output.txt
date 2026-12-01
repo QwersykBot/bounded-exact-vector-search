@@ -1,0 +1,17 @@
+test_arithmetic_environment_rechecked_after_construction (test_runtime.RuntimeChecks.test_arithmetic_environment_rechecked_after_construction) ... ok
+test_canonical_output_and_caller_mutation (test_runtime.RuntimeChecks.test_canonical_output_and_caller_mutation) ... ok
+test_close_context_and_after_close (test_runtime.RuntimeChecks.test_close_context_and_after_close) ... ok
+test_close_is_serialized_with_search (test_runtime.RuntimeChecks.test_close_is_serialized_with_search) ... ok
+test_failed_build_releases_native_allocations (test_runtime.RuntimeChecks.test_failed_build_releases_native_allocations) ... c++ -std=c++20 -O3 -march=x86-64 -mavx512f -mavx512bw -mavx512vnni -ffp-contract=off -fno-fast-math tests/failed_build.cpp -o build/test_failed_build
+Build succeeded.
+Failed domain/nonfinite builds and 3 allocation-failure stages release all tracked allocations.
+ok
+test_invalid_database_shape_and_type (test_runtime.RuntimeChecks.test_invalid_database_shape_and_type) ... ok
+test_noncontiguous_inputs_and_queries (test_runtime.RuntimeChecks.test_noncontiguous_inputs_and_queries) ... ok
+test_query_shape_type_k_and_domain (test_runtime.RuntimeChecks.test_query_shape_type_k_and_domain) ... ok
+test_unsupported_isa_fails_before_native (test_runtime.RuntimeChecks.test_unsupported_isa_fails_before_native) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.856s
+
+OK

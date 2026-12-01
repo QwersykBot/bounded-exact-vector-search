@@ -1,0 +1,7 @@
+{
+  "file": "historical_experiment.zip",
+  "bytes": 439370,
+  "sha256": "6103c3ac476ef527d4fea68d087b5e4d3adce165ae4f30454cf1b054d8eb635e",
+  "immutable_original_and_separate_pca_evidence": true,
+  "historical_binaries_are_not_runtime_installation_inputs": true
+}

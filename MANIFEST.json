@@ -1,0 +1,113 @@
+{
+  "created_utc": "2026-12-01T17:47:22.327036+00:00",
+  "runtime_source_only": true,
+  "historical_binary_evidence_is_separate": true,
+  "no_new_performance_benchmark": true,
+  "files": [
+    {
+      "path": "CHANGES.md",
+      "bytes": 2463,
+      "sha256": "e71f340f857a4949a0cabf1a329fdce1f7519bf3b587b4c4b5ce2a6fe787afba"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "bytes": 5800,
+      "sha256": "ae7bb7a0fb3a50ccc1f3ab90b5191a077d03b67320b98c2d19538e5e1fa4b933"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1321,
+      "sha256": "485cb1d2ba7d0584d7c4384ccb37bb36eef658db2393e6591de9d9fe4655b61f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6294,
+      "sha256": "ed8b8cfc694369dd3263c400a1d8af8f3f52e3f900bd9788ebfc7e0da748f64c"
+    },
+    {
+      "path": "SUPPORTED_DOMAIN.md",
+      "bytes": 2306,
+      "sha256": "e0af9ad56a0d4bbd265c984a3107f253ef42ebe278d1af149248e6d0c976dbce"
+    },
+    {
+      "path": "build.py",
+      "bytes": 1612,
+      "sha256": "01a066bcefa7cca727399d8441ba65505090c8f9844744540c6cbc74747aa7b4"
+    },
+    {
+      "path": "evidence/historical_archive_receipt.json",
+      "bytes": 264,
+      "sha256": "3e3a6787dd421e1770252c93349382455d211e46f22cbfebfbcb8be9dc27da8c"
+    },
+    {
+      "path": "evidence/historical_experiment.zip",
+      "bytes": 439370,
+      "sha256": "6103c3ac476ef527d4fea68d087b5e4d3adce165ae4f30454cf1b054d8eb635e"
+    },
+    {
+      "path": "exact_scan.cpp",
+      "bytes": 6633,
+      "sha256": "acca5468509e0f784949574165725213482d65d1cd0a5dcb441c286c33e066a3"
+    },
+    {
+      "path": "exact_vector.py",
+      "bytes": 7409,
+      "sha256": "9213606a5ccfb4403be6b6044f7ec906922325cab55fe5707112fe83a0974865"
+    },
+    {
+      "path": "example.py",
+      "bytes": 665,
+      "sha256": "ae5980a9f6192b1b04bf648148b9b21b8a92c7ce78f74870a2fc7cb5664dc5c9"
+    },
+    {
+      "path": "platform_support.py",
+      "bytes": 1588,
+      "sha256": "e36986dd3f70f32a6367aa05f1d39c2e79a0182134e2a47f6b3399b74d0193f9"
+    },
+    {
+      "path": "release_record/example_output.txt",
+      "bytes": 173,
+      "sha256": "3eacddb4c9b0cfa022f49e5c4f8fce956ce38109c80cace4aa9974fda60b6363"
+    },
+    {
+      "path": "release_record/kernel_delta.patch",
+      "bytes": 892,
+      "sha256": "7d03e754410ca224d7d6e8491ca82351d44ae43b3f44c218153a710bb0a1832f"
+    },
+    {
+      "path": "release_record/provenance.json",
+      "bytes": 1795,
+      "sha256": "5866255d3e892a5b4f66500b13d250a64b4016fb0091ef0e400262361db3d41d"
+    },
+    {
+      "path": "release_record/resource_receipt.json",
+      "bytes": 941,
+      "sha256": "162cef7b7ae29dd3454aed65e01a8f044cbfbebb2d98d3fcba2b9536143a4cb9"
+    },
+    {
+      "path": "release_record/test_output.txt",
+      "bytes": 1421,
+      "sha256": "8f0c48cf1a22bca4a587e5d0696096b77f3e78781a8a3ffc9a4c7deffc8505ee"
+    },
+    {
+      "path": "release_record/validation.json",
+      "bytes": 450,
+      "sha256": "a551902fbe2c2cfdada1e24454de255ea8d5ed609887afa173f8229901ce6da7"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 85,
+      "sha256": "8186424aca8eeb9a111e7a61fb12e0ddecd61f8c093cdda604d6fe3feb998f40"
+    },
+    {
+      "path": "tests/failed_build.cpp",
+      "bytes": 1419,
+      "sha256": "a691f605b07089135f0b91d28857603e4db183852d864b93af157fed89ff6e81"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "bytes": 6209,
+      "sha256": "8d1e3cf0b9fe131e7fba48c80e3fbb5013fe343637fd8eddb2c38e9217b659f0"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Neighbor row IDs:
+[[ 2 24 27]
+ [ 7  1  9]]
+Squared distances:
+[[0.         0.86865776 1.14977493]
+ [0.         0.50647951 0.95971038]]
+Owned original-coordinate bytes: 4096

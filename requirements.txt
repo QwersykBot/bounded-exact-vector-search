@@ -1,0 +1,2 @@
+# Verified runtime dependency; no dependency is downloaded by build.py.
+numpy==2.3.5

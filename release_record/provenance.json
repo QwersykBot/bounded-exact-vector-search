@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-01T17:46:45.206942+00:00",
+  "historical_directory_received_no_writes": true,
+  "protected_historical_top_level_file_hashes_unchanged": 47,
+  "historical_cpp_sha256": "a835013b643d1eb2479e03b8ad5b4400ee7c8a8f790d71628c4f14d56711388d",
+  "release_cpp_sha256": "acca5468509e0f784949574165725213482d65d1cd0a5dcb441c286c33e066a3",
+  "kernel_function_identity": {
+    "canonical": {
+      "byte_identical": true,
+      "sha256": "3517ec743b5a795d35c67722833f4dfebb40ca46711dedf6fd7b79c68cc149bb"
+    },
+    "quantize": {
+      "byte_identical": true,
+      "sha256": "3ea1ecd02ca7b50740b7c49fc5cdde915cb1a68034568b2a61b94898e99ce2db"
+    },
+    "int_dot": {
+      "byte_identical": true,
+      "sha256": "5aa5cde625ee1c44dc27ce6cb103ed2c72abc37829375aaed60227bc2ea08960"
+    },
+    "scan_search": {
+      "byte_identical": true,
+      "sha256": "af53b3c2a61f37817db9eab46af89ebffb70797426e2468858c498c5ccc4b330"
+    },
+    "scan_full": {
+      "byte_identical": true,
+      "sha256": "d67d3caf4948fd8c2b0578b5be8cd979dc4ad9aaa2c9173efe92df0c5c265bd6"
+    }
+  },
+  "native_delta": "memory include; unique_ptr ownership in scan_build; release only on success",
+  "historical_evidence_sha256": "6103c3ac476ef527d4fea68d087b5e4d3adce165ae4f30454cf1b054d8eb635e",
+  "runtime_compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "runtime_compile_flags": [
+    "-std=c++20",
+    "-O3",
+    "-march=x86-64",
+    "-mavx512f",
+    "-mavx512bw",
+    "-mavx512vnni",
+    "-ffp-contract=off",
+    "-fno-fast-math"
+  ],
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "platform": "Linux x86_64",
+  "new_performance_experiments": 0,
+  "raw_data_read_or_rerun": false,
+  "new_downloads_or_dependencies": 0,
+  "runtime_binary_in_release": false,
+  "runtime_is_unbenchmarked": true
+}

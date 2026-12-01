@@ -1,0 +1,31 @@
+{
+  "start_utc": "2026-12-01T17:38:15Z",
+  "deadline_utc": "2026-12-01T17:58:15Z",
+  "outer_deadline_utc": "2026-12-01T18:05:00Z",
+  "cpu_limit_seconds": 300,
+  "measured_child_controller_cpu_seconds": 6.311931,
+  "manual_bootstrap_unmetered_reserve_seconds": 5,
+  "new_download_body_bytes": 0,
+  "peak_sampled_group_rss_bytes": 346677248,
+  "cutoff": "Completed build, focused tests and example; final delivery receipt adds audit/packaging/upload CPU.",
+  "jobs": [
+    {
+      "label": "runtime_build",
+      "exit_code": 0,
+      "child_cpu_seconds": 2.978795,
+      "controller_cpu_seconds": 0.065569
+    },
+    {
+      "label": "runtime_risk_tests",
+      "exit_code": 0,
+      "child_cpu_seconds": 3.0159870000000004,
+      "controller_cpu_seconds": 0.078618
+    },
+    {
+      "label": "deterministic_example",
+      "exit_code": 0,
+      "child_cpu_seconds": 0.14220999999999998,
+      "controller_cpu_seconds": 0.030752
+    }
+  ]
+}

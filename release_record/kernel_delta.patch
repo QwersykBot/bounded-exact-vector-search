@@ -1,0 +1,23 @@
+--- historical/exact_scan.cpp
++++ runtime/exact_scan.cpp
+@@ -8,6 +8,7 @@
+ #include <cstdint>
+ #include <cstdlib>
+ #include <limits>
++#include <memory>
+ #include <queue>
+ #include <stdexcept>
+ #include <vector>
+@@ -49,10 +50,10 @@
+ void* scan_build(const float* x,size_t n,size_t d){
+     try{
+         if(d==0||d>4096)throw std::runtime_error("dimension outside certified domain");
+-        auto* p=new Index{x,n,d,((d+63)/64)*64,{},{}};
++        auto p=std::make_unique<Index>(Index{x,n,d,((d+63)/64)*64,{},{}});
+         p->codes.resize(n*p->pad);p->meta.resize(n);
+         for(size_t i=0;i<n;i++)p->meta[i]=quantize(x+i*d,d,p->pad,p->codes.data()+i*p->pad,true);
+-        return p;
++        return p.release();
+     }catch(const std::exception&){last_error="build failed: nonfinite/domain/allocation";return nullptr;}
+ }
+ void scan_free(void* handle){delete static_cast<Index*>(handle);}
